@@ -32,7 +32,7 @@ playerctl previous
 playerctl next
 ```
 
-In order to bind these commands to xeys, install [`xbindkeys`](https://wiki.archlinux.org/title/Xbindkeys).
+In order to bind these commands to keys, install [`xbindkeys`](https://wiki.archlinux.org/title/Xbindkeys).
 ```bash
 sudo pacman -S xbindkeys
 ```
