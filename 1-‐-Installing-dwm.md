@@ -1,5 +1,5 @@
 # Installing dwm
-This section picks up after booting into the system.
+This page picks up after booting into the system.
 
 Quick reminder update with:
 ```bash
