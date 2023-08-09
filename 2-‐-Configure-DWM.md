@@ -86,7 +86,7 @@ Sometimes, the automatic patching might fail. The likelihood of this happening i
 When this happens, a `.rej` file created. Take a look inside, it will tell which lines could not be modified. Lines to append will have a "+" at the start of the line and lines to be deleted, a "-". Now it is **your** turn to find where the lines are supposed to go and which ones to remove in the pertinent file. Example:
 
 The `patch` command shows an error and `dwm.c.rej` is created. Its contents:
-```
+```diff
 --- dwm.c
 +++ dwm.c
 @@ -1222,6 +1340,12 @@ maprequest(XEvent *e)
