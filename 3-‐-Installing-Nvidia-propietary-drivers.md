@@ -37,7 +37,7 @@ Note that nvidia-settings is not necessary but recommended. It is a graphical to
 
 [mkinitcpio](https://wiki.archlinux.org/title/Mkinitcpio) is a Bash script used to create an [initial ramdisk](https://en.wikipedia.org/wiki/Initial_ramdisk) environment. The script can fail if the boot partition is not big enough. A "not enough space error" can appear. It did happen to me and the solution consisted in resizing the partition with gparted.
 
-Adding this modules to the [mkinitcpio(8)](https://man.archlinux.org/man/mkinitcpio.8) configuration file will load them before anything else is done. As seen in the [Arch Wiki](https://wiki.archlinux.org/title/NVIDIA#mkinitcpio), if this module ([nvidia](https://archlinux.org/packages/?name=nvidia)) is added to the `initramfs`, mkinicpio must be run evervy time there is a `nvidia` driver update. To automate this process a pacman hook can be added.
+Adding this modules to the [mkinitcpio(8)](https://man.archlinux.org/man/mkinitcpio.8) configuration file will load them before anything else is done. As seen in the [Arch Wiki](https://wiki.archlinux.org/title/NVIDIA#mkinitcpio), if this module ([nvidia](https://archlinux.org/packages/?name=nvidia)) is added to the `initramfs`, mkinicpio must be run every time there is a `nvidia` driver update. To automate this process a pacman hook can be added:
 
 3. Adding the pacman hook
 - Find the *nvidia.hook* in [Hannu Korvala's repository](https://github.com/korvahannu/arch-nvidia-drivers-installation-guide/blob/main/nvidia.hook) or the [Arch Wiki](https://wiki.archlinux.org/title/NVIDIA#pacman_hook), make a local copy and open the file with your preferred editor.
