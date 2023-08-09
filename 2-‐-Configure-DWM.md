@@ -41,7 +41,7 @@ for file in "/etc/profile" "$HOME/.profile" "/etc/xprofile" "$HOME/xprofile"; do
 done
 ```
 And the last lines: 
-```
+```bash
 # Run user xsession shell script
 script="$HOME/.xsession"
 if [ -x "$script" -a ! -d "$script" ]; then
