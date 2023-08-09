@@ -14,7 +14,7 @@ Windows was installed in `Legacy` mode, booting in `BIOS/MBR` mode. This can be 
 - Checking the value of `BIOS mode` item (can be either `UEFI` or `Legacy`
 This made impossible for `os-prober` to detect windows. `os-prober` looks for an [EFI system partition](https://wiki.archlinux.org/title/EFI_system_partition), however, the windows drive consisted of only one partition with everything.
 
-### Not a solution but nice to have
+### Not a solution, but nice to have
 Go to `/etc/default/grub` and uncomment:
 ```
 # Probing for other operating systems is disabled for security reasons. Read
@@ -58,7 +58,7 @@ bcfg boot dump -v
 ```
 This should be it. After rebooting the system the boot option should show up in the GUI.
 
-## Solution to the initial problem
+# Solution to the initial problem
 Finally, after booting back into Arch, with `GRUB_DISABLE_OS_PROBER="false"` running:
 ```bash
 sudo grub-mkconfig -o /boot/grub/grub.cfg
