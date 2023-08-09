@@ -1,5 +1,5 @@
 # Arch installation
-This section will cover the instalation of Arch Linux and will end after successfully booting into a fresh Arch install.
+This page will cover the instalation of Arch Linux and will end after successfully booting into a fresh Arch install.
 
 Most of the steps are taken from the [Arch Wiki](https://wiki.archlinux.org/title/Installation_guide) and [Antonio's dotfiles](https://github.com/antoniosarosi/dotfiles).
 
