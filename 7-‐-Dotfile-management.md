@@ -20,7 +20,7 @@ lrwxrwxrwx  1 isac isac   45 MONTH  DAY HH:MM  alacritty -> ../repos/dotfiles/al
 3. Finally, the concrete config file `alacritty.yml` must be placed on a relative path from the target, `$HOME/` + `.config/alacritty/alacritty.yml`.
 
 # Dotfiles directly on the home directory
-For files like `.xprofile`, `.bashrc`, `.fehbg` or `.xbindkeysrc` that are directly on the home directory are easier to stow. Simply put them under a directory, the name does not matter. 
+For files like `.xprofile`, `.bashrc`, `.fehbg` or `.xbindkeysrc`, that are directly on the home directory are easier to stow. Simply put them under a directory, the name does not matter. 
 In this case, as there are a lot of files that start with 'x', I decided to name it `dotfiles/X`.
 These files can be directly "stowed" running:
 ```bash
