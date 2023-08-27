@@ -2,7 +2,7 @@
 This page focuses on theming what is seen at startup.
 
 ## LightDM
-The LightDM theme config is done using [aether](https://github.com/NoiSek/Aether#installation). It is looks amazing. As seen in the link, the installation requires to have `lightdm-webkit2-greeter` installed.
+The LightDM theme config is done using [aether](https://github.com/NoiSek/Aether#installation). It looks amazing. As seen in the link, the installation requires to have `lightdm-webkit2-greeter` installed.
 
 Previously, `lightdm-gtk-greeter` was installed. To change the greeter used, go to `/etc/lightdm/lightdm.conf` and modify `greeter-session` to `lightdm-webkit2-greeter`:
 ```
