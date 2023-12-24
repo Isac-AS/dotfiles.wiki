@@ -1,24 +1,5 @@
 # Configuring DWM
 This page contains the configuring process of DWM as well as other utilities and software.
-It could be called a rice, but it feels really simple to be a rice comparable to those in [r/unixporn](https://www.reddit.com/r/unixporn/?rdt=61146). I personally like it this simple and functional.
-
-## Installing nvchad
-There are many choices in life. Be a chad [chad](https://nvchad.com/):
-```bash
-git clone https://github.com/NvChad/NvChad ~/.config/nvim --depth 1
-```
-
-xclip rocks. Install xclip to have a nice clipboard manager.
-```
-sudo pacman -S xclip
-```
-
-### Installing nvchad dependencies
-It requires nerd-fonts and ripgrep
-```bash
-sudo pacman -S ttf-nerd-fonts-symbols
-sudo pacman -S ripgrep
-```
 
 ### About fonts
 Given a clean install has been performed, some characters can appear as a white box. That is because those fonts are missing. Try installing some fonts like:
